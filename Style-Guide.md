@@ -34,7 +34,7 @@
 - "Acts X times per round" (for boss monsters)
 - "Whenever you land a critical hit..."
 - "Whenever you hit a creature with a TYPE attack..."
-
+- "specified"
 # Common mistakes
 - training in a skill or defense, not proficiency
 - aptitude bonus, not proficiency bonus
