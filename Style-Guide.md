@@ -32,6 +32,8 @@
 - "cannot spend movement"
 - "travelling through [EFFECT] is [half/twice] as effective as usual"
 - "Acts X times per round" (for boss monsters)
+- "Whenever you land a critical hit..."
+- "Whenever you hit a creature with a TYPE attack..."
 
 # Common mistakes
 - training in a skill or defense, not proficiency
