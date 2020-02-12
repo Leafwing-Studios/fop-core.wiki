@@ -9,3 +9,4 @@
 * raging
 * self-buffs
 * stances
+* theft
