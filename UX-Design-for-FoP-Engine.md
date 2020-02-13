@@ -4,6 +4,8 @@
     * icons are integrated into rules text
 * less relevant information is hidden until focused
    * select unit, tile or effect to bring relevant information to foreground
+       * precisely one thing selected at any time
+            * swap between tiles on the battlemap, player options, tooltip and nothing
        * lightweight tooltip first
        * then expand tooltip into fullscreen info
    * toggleable layers
@@ -18,6 +20,8 @@
 # Layout
 * action history on left
    * outcomes pop up in top center, then collapse into the action history
+   * Subject -> Verb -> Object grammar
+       * With numbers for rolls and damage
    * rewind feature
        * can be used to reverse actions until either dice are rolled or your turn ends
        * non-reversible 
@@ -35,7 +39,8 @@
    * zoomable
    * scrollable
 * player options on bottom left
-   * movement remaining
+   * movement remaining on far left
+   * end turn on far right
    * collapsable action-type arrays
        * scrollable
        * rearrangeable
@@ -45,9 +50,6 @@
    * tooltips always show 
    * settings icon at all times
 * detailed info pulls up full screen display with art
-* combat option details take over player options space at bottom
-
-# Prompts
 
 # Tile Information
 * custom runes for each character
@@ -61,22 +63,36 @@
 * tiles are "raised" slightly when focused, showing details
 * ground effects shown as glowing tile edges, with interspersed colors for multiple effects
 
+# Prompts
+* when you would take an irreversible action
+* when you end your turn with unspent actions
+* when you would provoke an attack of opportunity
+* when you have the option to block or take an attack of opportunity
+* some way to use Resolve after rolls
+
 # Symbols needed
-- character
-- statuses
-   - conditions
-   - afflictions
-   - other statuses
-- common environment objects (abstract)
-   - opaque and transparent, full and complete obstructions
-   - doors
-   - chests
-   - traps?
-- specific actions
-   - core actions
-   - class actions
-   - affix-granted actions
-- action types (major, minor, reaction)
-- gear types (arms, armor, trinket, misc)
-- !dice, just use text
-- !element, use color instead
+* character
+* statuses
+   * conditions
+   * afflictions
+   * other statuses
+* common environment objects (abstract)
+   * unexplored
+   * special terrain types
+       * water
+       * difficult terrain
+       * opaque and transparent, partial and full obstructions (including walls)
+   * doors
+   * chests
+   * other interactables
+* specific actions
+   * core actions
+   * class actions
+   * affix-granted actions
+* each skill
+* action types (major, minor, reaction)
+* gear types (arms, armor, trinket, misc)
+* d20 to confirm action
+* Resolve
+* !dice, just use text
+* !element, use color instead
