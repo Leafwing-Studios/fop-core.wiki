@@ -53,7 +53,7 @@
 
 # Tile Information
 * custom runes for each character
-    * hollow to allow for statuses
+    * hollow or solid center to allow for status display
     * fixed, unique colors
     * quick distinction between sides of conflict
         * what should this be?
