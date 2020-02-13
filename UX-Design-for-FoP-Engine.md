@@ -11,7 +11,7 @@
         * vision by side
         * threatened zones
 * minimal animation
-* keyboard-only and mouse-only controllable
+* controllable with only keyboard or only mouse
 
 # Layout
 * action history on left
