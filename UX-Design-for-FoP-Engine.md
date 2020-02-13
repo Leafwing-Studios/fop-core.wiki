@@ -78,7 +78,7 @@
    * other statuses
 * common environment objects (20)
    * unexplored
-   * special terrain types
+   * special terrain types (displayed as textures)
        * water
        * difficult terrain
        * opaque and transparent, partial and full obstructions (including walls)
