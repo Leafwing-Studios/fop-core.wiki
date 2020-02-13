@@ -55,13 +55,12 @@
 * custom runes for each character
     * hollow or solid center to allow for status display
     * fixed, unique colors
-    * quick distinction between sides of conflict
-        * what should this be?
-    * relative life totals show via luminosity of runes 
+    * runes glow in different colors per side
+    * relative life totals show via luminosity of runes
 * statuses in the center, shrinking to fill a constant circle
-* stacks of statuses show in bottom right corner of icon
-* tiles are "raised" slightly when focused, showing details
+    * number of stacks show in bottom right corner of icon
 * ground effects shown as glowing tile edges, with interspersed colors for multiple effects
+* tiles are "raised" slightly when focused, showing details
 
 # Prompts
 * when you would take an irreversible action
