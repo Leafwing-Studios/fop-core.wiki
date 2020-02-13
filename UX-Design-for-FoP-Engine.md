@@ -71,12 +71,12 @@
 * some way to use Resolve after rolls
 
 # Symbols needed
-* character
-* statuses
+* character (100)
+* statuses (20)
    * conditions
    * afflictions
    * other statuses
-* common environment objects (abstract)
+* common environment objects (20)
    * unexplored
    * special terrain types
        * water
@@ -85,14 +85,12 @@
    * doors
    * chests
    * other interactables
-* specific actions
-   * core actions
-   * class actions
-   * affix-granted actions
-* each skill
-* action types (major, minor, reaction)
-* gear types (arms, armor, trinket, misc)
-* d20 to confirm action
-* Resolve
-* !dice, just use text
-* !element, use color instead
+* specific actions 
+   * core actions (30)
+   * class actions (20 * 10 = 200)
+   * affix-granted actions (20)
+* each skill (20)
+* action types (major, minor, reaction) (3)
+* gear types (arms, armor, trinket, misc) (4)
+* d20 to confirm action (1)
+* Resolve (1)
