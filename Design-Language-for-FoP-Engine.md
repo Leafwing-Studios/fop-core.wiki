@@ -5,6 +5,7 @@
 * selecting an icon highlights all relevant information
 * light animation at most
 * layers for various effects (vision especially)
+* icons are integrated into rules text
 
 # Layout
 * action history on left
@@ -29,9 +30,19 @@
 # Symbols needed
 - character
 - statuses
+   - conditions
+   - afflictions
+   - other statuses
 - common environment objects (abstract)
+   - opaque and transparent, full and complete obstructions
+   - doors
+   - chests
+   - traps?
 - specific actions
-- action types
-- gear types
+   - core actions
+   - class actions
+   - affix-granted actions
+- action types (major, minor, reaction)
+- gear types (arms, armor, trinket, misc)
 - !dice, just use text
 - !element, use color instead
