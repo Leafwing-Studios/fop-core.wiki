@@ -10,8 +10,10 @@
         * light levels
         * vision by side
         * threatened zones
+   * distinct modes for different uses, if more are added (i.e. editing)
 * minimal animation
-* controllable with only keyboard or only mouse
+* controllable with keyboard-alone or mouse-alone
+   * rebinds, but no layout shuffling
 
 # Layout
 * action history on left
