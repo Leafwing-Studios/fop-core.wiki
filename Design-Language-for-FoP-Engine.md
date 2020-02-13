@@ -1,32 +1,57 @@
 # Guiding Principles
 * black and white, with colors for elements
 * abstract, symbol-driven representation of the battle
+    * icons are integrated into rules text
 * less relevant information is hidden until focused
-* selecting an icon highlights all relevant information
-* light animation at most
-* layers for various effects (vision especially)
-* icons are integrated into rules text
+   * select unit, tile or effect
+   * lightweight tooltips
+   * selecting entities brings relevant information to the foreground
+   * toggleable layers
+        * light levels
+        * vision by side
+        * threatened zones
+* minimal animation
+* keyboard-only and mouse-only controllable
 
 # Layout
 * action history on left
+   * rewind feature
+       * can be used to reverse actions until either dice are rolled or your turn ends
+   * actions types highlighted when selected
+   * creatures highlighted when selected
 * initiative order on right 
    * shows when effects are removed
+       * inset under start or end of turn
+       * ongoing effects listed at top, with inset number if multiple rounds remaining
    * does not show turns past end of round
-* player options on bottom
+   * creatures highlighted when selected
+   * effect duration highlighted when tile is selected that has them
 * battlegrid in center
-* tooltips bottom right
+   * zoomable
+   * scrollable
+* player options on bottom right
+   * movement remaining
+   * collapsable action type bars
+   * greyed out when not available
+* tooltips and chat share bottom left
 * legend top right when present
 * detailed info pulls up full screen display with art
 * combat option details take over player options space at bottom
 * outcomes pop up then collapse into the action history
 * chat bottom left when visible
 
+# Prompts
+
 # Tile Information
-* hollow, custom runes for each character with distinctive colors
+* custom runes for each character
+    * hollow to allow for statuses
+    * fixed, unique colors
+    * quick distinction between sides of conflict
+        * what should this be?
+    * relative life totals show via luminosity of runes 
 * statuses in the center, shrinking to fill a constant circle
 * stacks of statuses show in bottom right corner of icon
-* tiles pop out when focused, showing details
-* relative life totals show via luminosity of runes
+* tiles are "raised" slightly when focused, showing details
 * ground effects shown as glowing tile edges, with interspersed colors for multiple effects
 
 # Symbols needed
