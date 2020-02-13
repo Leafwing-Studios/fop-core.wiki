@@ -9,7 +9,9 @@
 
 # Layout
 * action history on left
-* initiative order on right, showing when effects are removed. Does not show turns past end of round
+* initiative order on right 
+   * shows when effects are removed
+   * does not show turns past end of round
 * player options on bottom
 * battlegrid in center
 * tooltips bottom right
