@@ -29,12 +29,15 @@
 * battlegrid in center
    * zoomable
    * scrollable
-* player options on bottom right
+* player options on bottom left
    * movement remaining
-   * collapsable action type bars
+   * collapsable action-type arrays
+       * scrollable
+       * rearrangeable
    * greyed out when not available
-* tooltips and chat share bottom left
-* legend top right when present
+* tooltips and chat share bottom right
+   * chat shown, except when tooltip using instead
+   * settings icon at all times
 * detailed info pulls up full screen display with art
 * combat option details take over player options space at bottom
 * outcomes pop up then collapse into the action history
