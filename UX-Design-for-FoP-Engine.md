@@ -19,13 +19,13 @@
        * can be used to reverse actions until either dice are rolled or your turn ends
    * actions types highlighted when selected
    * creatures highlighted when selected
-* initiative order on right 
+* round order on right 
    * shows when effects are removed
        * inset under start or end of turn
        * ongoing effects listed at top, with inset number if multiple rounds remaining
    * does not show turns past end of round
    * creatures highlighted when selected
-   * effect duration highlighted when tile is selected that has them
+   * effects highlighted when tile is selected that has them
 * battlegrid in center
    * zoomable
    * scrollable
