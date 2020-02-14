@@ -35,7 +35,6 @@
 - select current action
 - select specific action
 - confirm action
-- 
 
 # Tooltip
 - more detail
