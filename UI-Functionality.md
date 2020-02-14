@@ -22,10 +22,13 @@
 
 # Action history
 - select different actions
+- examine action
 - rewind
 
-
 # Turn Order
+- select different turns
+- select different effects
+- examine selected
 
 # Player Options
 - select action type
