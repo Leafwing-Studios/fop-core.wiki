@@ -36,6 +36,7 @@
    * effects highlighted when tile is selected that has them
 * battlegrid in center
    * shows characters, environment and tile effects
+   * isometric (or maybe top-down) view
    * zoomable
    * scrollable
 * player options on bottom left
@@ -54,8 +55,9 @@
 # Tile Information
 * custom runes for each character
     * hollow or solid center to allow for status display
-    * fixed, unique colors
-    * runes glow in different colors per side
+    * fixed, unique colors 
+         * thin black / white lining on tiles to allow glow
+    * runes glow in different colors based on side of combat
     * relative life totals show via luminosity of runes
 * statuses in the center, shrinking to fill a constant circle
     * number of stacks show in bottom right corner of icon
