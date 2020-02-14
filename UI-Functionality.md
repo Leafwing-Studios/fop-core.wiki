@@ -1,5 +1,4 @@
 # Navigation
-- next / previous zone
 - select zone
     - dialog
     - battlemap
@@ -8,6 +7,10 @@
     - player options
     - tooltip
     - chat
+- next / previous zone
+- menu
+- character sheet
+- campaign log
 
 # Dialogs
 - confirm
@@ -52,9 +55,3 @@
 - minor action
 - action X within category
 - rearrange action bar
-
-# Meta
-- menu
-- settings
-- character sheet
-- campaign log
