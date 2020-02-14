@@ -27,7 +27,7 @@
    - move around (WASD / WEASZX)
 - zoom (+/-)
 - pan (move selected tile to edge)
-- show/hide coordinates (\)
+- show/hide coordinates (\\)
 
 # Action history
 - select different actions (Up, W / Down, S)
