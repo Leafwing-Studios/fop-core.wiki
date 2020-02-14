@@ -48,8 +48,11 @@
    * greyed out when not available
 * tooltips and chat share bottom right
    * chat shown, except when tooltip using instead
-   * tooltips always show 
-   * settings icon at all times
+   * tooltips always show hotkeys
+* universal buttons go in the very bottom right
+    * menu
+    * character sheet
+    * campaign log
 * detailed info pulls up full screen display with art
 
 # Tile Information
