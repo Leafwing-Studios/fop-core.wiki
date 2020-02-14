@@ -29,7 +29,7 @@
 - pan (move selected tile to edge)
 - show/hide coordinates (\\)
 
-# Action history
+# Action History
 - select different actions (Up, W / Down, S)
 - inspect action (Enter / ?)
 - rewind (R)
