@@ -58,7 +58,7 @@
 - select messages (Shift + Arrows)
 - select entire message (Ctrl + A)
 - cut, copy, paste (Ctrl + X, Ctrl+C, Ctrl + V)
-- set channel (/-commands)
+- set channel (\\-commands)
 
 # Details
 - close details (Esc)
