@@ -18,7 +18,7 @@
    * rebinds, but no layout shuffling
 
 # Layout
-* action history on left
+* __action history__ on left
    * outcomes pop up in top center, then collapse into the action history
    * Subject -> Verb -> Object grammar
        * With numbers for rolls and damage
@@ -27,33 +27,33 @@
        * non-reversible 
    * actions types highlighted when selected
    * creatures highlighted when selected
-* round order on right
+* __turn order__ on right
    * shows when effects are removed
        * inset under start or end of turn
        * ongoing effects listed at top, with inset number if multiple rounds remaining
    * does not show turns past end of round
    * creatures highlighted when selected
    * effects highlighted when tile is selected that has them
-* battlegrid in center
+* __battlegrid__ in center
    * shows characters, environment and tile effects
    * isometric (or maybe top-down) view
    * zoomable
    * scrollable
-* player options on bottom left
+* __actions__ on bottom left
    * movement remaining on far left
    * end turn on far right
    * collapsable arrays by action-type
        * scrollable
        * rearrangeable
    * greyed out when not available
-* tooltips and chat share bottom right
+* __tooltips__ and __chat__ share bottom right
    * chat shown, except when tooltip using instead
    * tooltips always show hotkeys
-* universal buttons go in the very bottom right
+* __utilities__ go in the very bottom right
     * menu
     * character sheet
     * campaign log
-* detailed info pulls up full screen display with art
+* __details__ pulls up full screen display with art
 
 # Tile Information
 * custom runes for each character
