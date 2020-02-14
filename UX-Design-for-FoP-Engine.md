@@ -69,7 +69,7 @@
 * when you have the option to block or take an attack of opportunity
 * some way to use Resolve after rolls
 
-# Symbols needed
+# Symbols Needed
 * character (100)
 * statuses (20)
    * conditions
