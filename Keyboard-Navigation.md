@@ -24,7 +24,7 @@
 # Battlemap
 - move selected tile
    - jump to coordinates (Q -> Text) 
-   - move to adjacent tile (WASD | Arrows / WEASZX)
+   - move to adjacent tile (Square: WASD / Arrows, Grid: WEASZX)
 - zoom (+/-)
 - pan (move selected tile to edge)
 - show/hide coordinates (\\)
