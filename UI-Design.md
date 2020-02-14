@@ -80,6 +80,9 @@
 * when you would provoke an attack of opportunity
 * when you have the option to block or take an attack of opportunity
 * some way to use Resolve after rolls
+* essence tap
+* tenacity
+* return
 
 # Symbols Needed
 * character (100)
