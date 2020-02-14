@@ -18,6 +18,12 @@
    * rebinds, but no layout shuffling
 
 # Layout
+* __dialog__ in center top
+* __battlemap__ in center
+   * shows characters, environment and tile effects
+   * isometric (or maybe top-down) view
+   * zoomable
+   * scrollable
 * __action history__ on left
    * outcomes pop up in top center, then collapse into the action history
    * Subject -> Verb -> Object grammar
@@ -34,11 +40,6 @@
    * does not show turns past end of round
    * creatures highlighted when selected
    * effects highlighted when tile is selected that has them
-* __battlegrid__ in center
-   * shows characters, environment and tile effects
-   * isometric (or maybe top-down) view
-   * zoomable
-   * scrollable
 * __actions__ on bottom left
    * movement remaining on far left
    * end turn on far right
