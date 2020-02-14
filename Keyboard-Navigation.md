@@ -8,10 +8,10 @@
     - tooltips / chat
     - utilities
     - details
-- next / previous zone
+- next / previous zone (Tab / Shift + Tab)
     - skip details, otherwise follow order above
 - hotkeys for utilities
-    - menu
+    - menu (
     - character sheet
     - campaign log
 
