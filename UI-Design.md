@@ -46,7 +46,7 @@
    * collapsable arrays by action-type
        * scrollable
        * rearrangeable
-   * greyed out when not available
+   * greyed out when not available, highlighting the cause
 * __tooltips__ and __chat__ share bottom right
    * chat shown, except when tooltip using instead
    * tooltips always show hotkeys
