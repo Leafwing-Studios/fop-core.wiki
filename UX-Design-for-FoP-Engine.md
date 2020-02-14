@@ -41,7 +41,7 @@
 * player options on bottom left
    * movement remaining on far left
    * end turn on far right
-   * collapsable action-type arrays
+   * collapsable arrays by action-type
        * scrollable
        * rearrangeable
    * greyed out when not available
