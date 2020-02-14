@@ -4,9 +4,9 @@
     - battlemap
     - action history
     - turn order
-    - player options
-    - tooltip
-    - chat
+    - actions
+    - tooltips / chat
+    - utilities
 - next / previous zone
 - menu
 - character sheet
