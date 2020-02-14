@@ -7,10 +7,13 @@
     - actions
     - tooltips / chat
     - utilities
+    - details
 - next / previous zone
-- menu
-- character sheet
-- campaign log
+    - skip details, otherwise follow order above
+- hotkeys for utilities
+    - menu
+    - character sheet
+    - campaign log
 
 # Dialogs
 - confirm
@@ -21,26 +24,33 @@
 - move focus
    - jump to coordinates
    - move around
-- focus tile
+- inspect focused tile
 
 # Action history
 - select different actions
-- examine action
+- inspect action
 - rewind
 
 # Turn Order
 - select different turns
 - select different effects
-- examine selected
+- inspect selected
 
 # Player Options
-- select action type
-- select current action
+- select / deselect action type
+- select / deselect current action
 - select specific action
 - confirm action
 
+# Actions
+- move
+- major action
+- minor action
+- action X within category
+- rearrange action bar
+
 # Tooltip
-- more detail
+- none
 
 # Chat
 - send message
@@ -49,9 +59,10 @@
 - cut, copy, paste
 - set channel
 
-# Actions
-- move
-- major action
-- minor action
-- action X within category
-- rearrange action bar
+# Details
+- close details
+- next / previous section
+
+# Utilities
+- next / previous utility
+- select utility
