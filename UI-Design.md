@@ -54,7 +54,9 @@
     * menu
     * character sheet
     * campaign log
-* __details__ pulls up full screen display with art
+* __details__ pulls up full screen display 
+    * panel of art on left
+    * affixes and statistics on right; some info obscured for players
 
 # Tile Information
 * custom runes for each character
