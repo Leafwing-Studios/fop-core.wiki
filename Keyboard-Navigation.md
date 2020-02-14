@@ -47,6 +47,7 @@
 - select specific action type or action (1-9)
 - confirm action (Enter)
 - unlock / lock actions from bar to rearrange (Shift-Enter)
+- end turn (Ctrl + Enter)
 
 # Tooltip
 - none
