@@ -17,6 +17,22 @@
 * controllable with keyboard-alone or mouse-alone
    * rebinds, but no layout shuffling
 
+# Action flow
+
+## Your Turn
+1. Select action type
+2. Select action
+3. Configure action
+4. (Optional) Inspect tiles or creatures
+    1. Go to 3.
+5. Confirm action.
+6. Go to 1 unless out of actions.
+7. End turn. 
+
+## Others' Turn
+1. Inspect environment.
+2. Respond to triggers.
+
 # Layout
 * __dialog__ in center top
 * __battlemap__ in center
