@@ -7,6 +7,7 @@
     - turn order (O)
     - actions (F)
     - tooltips / chat (`)
+        - toggles between if already selected
     - utilities (U)
     - details (?)
 - next / previous zone (Tab / Shift + Tab)
