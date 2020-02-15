@@ -8,3 +8,4 @@
 * https://www.myth-weavers.com/
 * https://www.kassoon.com/dnd/town-generator/
 * Mythic GM Emulator
+* https://www.reddit.com/r/RPGdesign/comments/f2xykp/my_attempt_at_highvariety_loot_generation_and/
