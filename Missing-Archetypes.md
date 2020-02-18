@@ -4,7 +4,6 @@
 * deathknight
 * alchemist
 * element bender
-* beserker
 * mount expert
 * psions
 * warlock / lich
