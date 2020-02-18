@@ -6,7 +6,6 @@
 * possession of allies / enemies
 * multiple turns per round PC (see chronomancer draft)
 * battlefield threads that harm
-* raging
-* self-buffs
 * stances
+* flexible self-buffs
 * theft
