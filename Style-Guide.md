@@ -42,6 +42,7 @@
 - "your critical hit threshold is lowered once", not "your critical hit range is increased by one"
 - "Instant", not "Instantaneous"
 - "apply [CONDITION / AFFLICTION]" or "apply X stacks of [CONDITION / AFFLICTION]", not "CONDITION until..." or "apply AFFLICTION X" unless needed to produce a different effect
+- start of turn, not beginning of turn
 - "As usual" or "Like normal", not "As normal"
 - "frightened", not "afraid"
 - taunted and frightened conditions need both subject and object
