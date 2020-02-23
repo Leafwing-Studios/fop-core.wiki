@@ -11,3 +11,4 @@
 * weapon swapper
 * antimage
 * plague doctor
+* patronus summoning
