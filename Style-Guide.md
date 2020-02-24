@@ -46,4 +46,4 @@
 - "As usual" or "Like normal", not "As normal"
 - "frightened", not "afraid"
 - taunted and frightened conditions need both subject and object
-
+- check for all double spaces
