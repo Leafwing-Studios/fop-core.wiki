@@ -47,3 +47,4 @@
 - "frightened", not "afraid"
 - taunted and frightened conditions need both subject and object
 - check for all double spaces
+- "electric" and "corrosive" damage, not "lightning", "electricity" or "corrosion"
