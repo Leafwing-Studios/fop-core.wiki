@@ -35,6 +35,8 @@
 - "Whenever you land a critical hit..."
 - "Whenever you hit a creature with a TYPE attack..."
 - "specified"
+- "As usual, you can’t increase your attributes above +5 in this way."
+
 # Common mistakes
 - training in a skill or defense, not proficiency
 - aptitude bonus, not proficiency bonus
