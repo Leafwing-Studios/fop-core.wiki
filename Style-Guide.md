@@ -37,6 +37,7 @@
 - "specified"
 - "As usual, you can’t increase your attributes above +5 in this way."
 - "move into an adjacent empty tile without provoking an attack of opportunity or spending movement."
+- "If you have not yet spend movement on your turn... If you do so, you may not spend movement until the start of your next turn."
 
 # Common mistakes
 - training in a skill or defense, not proficiency
