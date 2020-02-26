@@ -36,6 +36,7 @@
 - "Whenever you hit a creature with a TYPE attack..."
 - "specified"
 - "As usual, you can’t increase your attributes above +5 in this way."
+- "move into an adjacent empty tile without provoking an attack of opportunity or spending movement."
 
 # Common mistakes
 - training in a skill or defense, not proficiency
