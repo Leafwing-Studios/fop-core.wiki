@@ -38,7 +38,8 @@
 - "As usual, you can’t increase your attributes above +5 in this way."
 - "move into an adjacent empty tile without provoking an attack of opportunity or spending movement."
 - "If you have not yet spend movement on your turn, OPTION. If you do so, you may not spend movement until the start of your next turn."
-"Whenever you apply a boon to another creature, EFFECT. When you apply a boon to several creatures at the same time, this effect only triggers once."
+- "Whenever you apply a boon to another creature, EFFECT. When you apply a boon to several creatures at the same time, this effect only triggers once."
+- "Whenever a creature moves into a tile you are threatening while already threatened by you, they provoke an attack of opportunity."
 
 # Common mistakes
 - training in a skill or defense, not proficiency
