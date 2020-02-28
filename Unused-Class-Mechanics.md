@@ -9,3 +9,6 @@
 * stances
 * flexible self-buffs
 * theft
+* resources embed in foes
+* minion master
+* temporarily sacrifice life ala Zac
