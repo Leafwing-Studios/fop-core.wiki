@@ -1,9 +1,7 @@
-* scholar
 * bard
 * witch
 * deathknight
 * alchemist
-* element bender
 * mount expert
 * psions
 * warlock / lich
@@ -12,3 +10,4 @@
 * antimage
 * plague doctor
 * patronus summoning
+* wild shaper
